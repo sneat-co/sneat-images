@@ -1,13 +1,13 @@
 module github.com/sneat-co/sneat-images/backend
 
-go 1.26.0
+go 1.27.0
 
 toolchain go1.27.4
 
 require (
 	cloud.google.com/go/storage v1.71.1
-	github.com/dal-go/dalgo v0.104.2
-	github.com/dal-go/record v0.1.5
+	github.com/dal-go/dalgo v0.104.3
+	github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a
 	github.com/sneat-co/sneat-ext-contracts/media v0.1.2
 	github.com/sneat-co/sneat-go-core v0.87.2
 	github.com/strongo/validation v0.0.19
@@ -25,7 +25,7 @@ require (
 	github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric v0.63.0 // indirect
 	github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping v0.63.0 // indirect
 	github.com/RoaringBitmap/roaring/v2 v2.30.0 // indirect
-	github.com/bits-and-blooms/bitset v1.24.6 // indirect
+	github.com/bits-and-blooms/bitset v1.29.0 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/cncf/xds/go v0.0.0-20260202195803-dba9d589def2 // indirect
 	github.com/crediterra/money v0.4.2 // indirect
