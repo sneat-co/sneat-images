@@ -84,8 +84,8 @@ github.com/rogpeppe/go-internal v1.14.1 h1:UQB4HGPB6osV0SQTLymcB4TgvyWu6ZyliaW0t
 github.com/rogpeppe/go-internal v1.14.1/go.mod h1:MaRKkUm5W0goXpeCfT7UZI6fk/L7L7so1lCWt35ZSgc=
 github.com/sneat-co/sneat-ext-contracts/media v0.1.2 h1:xskxD0M5c3yiA/GPr12he3XJDbYogjOuB7yB0GDc1FI=
 github.com/sneat-co/sneat-ext-contracts/media v0.1.2/go.mod h1:h9Oe1tfafplZzHu8JhDNmyHkKKiYSP77qKPH6TAFj9k=
-github.com/sneat-co/sneat-go-core v0.87.3 h1:Nlwuj5EqgL0fzK3a+XDzKup5+kM9J/ggv8dlgy1f+Y8=
-github.com/sneat-co/sneat-go-core v0.87.3/go.mod h1:bMaL//gR7joSdBQJpNtMGsZvoiu2qWkWDaXsPchfezo=
+github.com/sneat-co/sneat-go-core v0.87.5 h1:Ko9MhaZVgUy9+aaF8NQtDfq1KvfoTY6lyVHHyvCQxr8=
+github.com/sneat-co/sneat-go-core v0.87.5/go.mod h1:pjv8xh15vltpqBuaenfzdveHK/U2qxq0Yp5CmHwFPno=
 github.com/spiffe/go-spiffe/v2 v2.8.1 h1:eXZMLsu+3MLEPJyGJkolqtVrteZfQdUpOWj6LTiDl/E=
 github.com/spiffe/go-spiffe/v2 v2.8.1/go.mod h1:47Q0Q9/AqGha8QLHp+kxpH4Wca7X7EnOtlIJy3mxZ3U=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
