@@ -6,7 +6,7 @@ toolchain go1.27.4
 
 require (
 	cloud.google.com/go/storage v1.71.1
-	github.com/dal-go/dalgo v0.105.0
+	github.com/dal-go/dalgo v0.105.1
 	github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a
 	github.com/sneat-co/sneat-ext-contracts/media v0.1.2
 	github.com/sneat-co/sneat-go-core v0.88.1
