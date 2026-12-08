@@ -9,7 +9,7 @@ require (
 	github.com/dal-go/dalgo v0.105.1
 	github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a
 	github.com/sneat-co/sneat-ext-contracts/media v0.1.2
-	github.com/sneat-co/sneat-go-core v0.88.1
+	github.com/sneat-co/sneat-go-core v0.89.3
 	github.com/strongo/validation v0.0.19
 	google.golang.org/api v0.317.0
 )
@@ -28,7 +28,7 @@ require (
 	github.com/bits-and-blooms/bitset v1.29.0 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/cncf/xds/go v0.0.0-20260202195803-dba9d589def2 // indirect
-	github.com/crediterra/money v0.4.2 // indirect
+	github.com/crediterra/money v0.4.3 // indirect
 	github.com/envoyproxy/go-control-plane/envoy v1.39.1-0.20260819172001-e6e3fd93e4be // indirect
 	github.com/envoyproxy/protoc-gen-validate v1.3.3 // indirect
 	github.com/felixge/httpsnoop v1.1.0 // indirect
