@@ -9,7 +9,7 @@ require (
 	github.com/dal-go/dalgo v0.105.2
 	github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a
 	github.com/sneat-co/sneat-ext-contracts/media v0.1.2
-	github.com/sneat-co/sneat-go-core v0.91.0
+	github.com/sneat-co/sneat-go-core v0.91.1
 	github.com/strongo/validation v0.0.20
 	google.golang.org/api v0.317.0
 )
@@ -49,7 +49,7 @@ require (
 	github.com/strongo/logus v0.4.9 // indirect
 	github.com/strongo/random v0.0.3 // indirect
 	github.com/strongo/slice v0.3.17 // indirect
-	github.com/strongo/strongoapp v0.31.76 // indirect
+	github.com/strongo/strongoapp v0.31.77 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.1 // indirect
 	go.opentelemetry.io/contrib/detectors/gcp v1.47.0 // indirect
 	go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc v0.72.0 // indirect
