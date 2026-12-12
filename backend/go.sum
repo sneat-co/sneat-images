@@ -37,8 +37,8 @@ github.com/cncf/xds/go v0.0.0-20260202195803-dba9d589def2/go.mod h1:qwXFYgsP6T7X
 github.com/creack/pty v1.1.9/go.mod h1:oKZEueFk5CKHvIhNR5MUki03XCEU+Q6VDXinZuGJ33E=
 github.com/crediterra/money v0.4.3 h1:OT5ca1CGjLydw3oNE06QFCJ4LkzkOdNnkoT11hWhyDU=
 github.com/crediterra/money v0.4.3/go.mod h1:v1LjiUrGIVmK0L070iz4ghVDhqVGiyd9vNX0XJOLGak=
-github.com/dal-go/dalgo v0.105.2 h1:SvmRzJBQnHnFwySAFUOyZwc7sQNay5YiQTw5X4VN1Sk=
-github.com/dal-go/dalgo v0.105.2/go.mod h1:2AqUWxJ1DLGxTPLk6tMGHu+RFf2bfJ5NaA3amJMgqS0=
+github.com/dal-go/dalgo v0.105.3 h1:VCT5FEGSApN20im7z7nueFXCD6/z4Ip627wzAhtt4SE=
+github.com/dal-go/dalgo v0.105.3/go.mod h1:Lc+JKU7mvKagKBp5VvPZYcTBVbMYZcQarHK27OsLFI0=
 github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a h1:2Nx+YDFp67QSudMeLX/W/G5tWrP1tk5+H7ANR4pdK3E=
 github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a/go.mod h1:8yuL/qjLpoIv+SGjw9MHcZFv5VRAq5+4sWCqmpC0iVM=
 github.com/envoyproxy/go-control-plane v0.14.0 h1:hbG2kr4RuFj222B6+7T83thSPqLjwBIfQawTkC++2HA=
