@@ -1,11 +1,11 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Implementing
 ---
 
 # Feature: Shared media platform
 
-> [SpecScore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/sneat-co/sneat-images/spec/features/shared-media-platform?op=explore) | [Edit](https://specscore.studio/app/github.com/sneat-co/sneat-images/spec/features/shared-media-platform?op=edit) | [Ask question](https://specscore.studio/app/github.com/sneat-co/sneat-images/spec/features/shared-media-platform?op=ask) | [Request change](https://specscore.studio/app/github.com/sneat-co/sneat-images/spec/features/shared-media-platform?op=request-change) |
+> [SpecsCore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/sneat-co/sneat-images/spec/features/shared-media-platform?op=explore) | [Edit](https://specscore.studio/app/github.com/sneat-co/sneat-images/spec/features/shared-media-platform?op=edit) | [Ask question](https://specscore.studio/app/github.com/sneat-co/sneat-images/spec/features/shared-media-platform?op=ask) | [Request change](https://specscore.studio/app/github.com/sneat-co/sneat-images/spec/features/shared-media-platform?op=request-change) |
 **Status:** Implementing
 **Source Ideas:** —
 
@@ -152,4 +152,4 @@ are discoverable, and cleanup is idempotent and logs missing objects/count drift
 None at this time.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*
