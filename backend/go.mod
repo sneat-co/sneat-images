@@ -9,7 +9,7 @@ require (
 	github.com/dal-go/dalgo v0.105.4
 	github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a
 	github.com/sneat-co/sneat-ext-contracts/media v0.1.2
-	github.com/sneat-co/sneat-go-core v0.91.5
+	github.com/sneat-co/sneat-go-core v0.91.6
 	github.com/strongo/validation v0.0.20
 	google.golang.org/api v0.318.0
 )
@@ -43,7 +43,7 @@ require (
 	github.com/mschoch/smat v0.2.0 // indirect
 	github.com/planetscale/vtprotobuf v0.6.1-0.20240319094008-0393e58bdf10 // indirect
 	github.com/spiffe/go-spiffe/v2 v2.8.1 // indirect
-	github.com/strongo/analytics v0.2.15 // indirect
+	github.com/strongo/analytics v0.2.16 // indirect
 	github.com/strongo/decimal v0.1.2 // indirect
 	github.com/strongo/delaying v0.3.1 // indirect
 	github.com/strongo/logus v0.4.10 // indirect
