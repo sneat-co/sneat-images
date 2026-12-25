@@ -9,7 +9,7 @@ require (
 	github.com/dal-go/dalgo v0.105.6
 	github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a
 	github.com/sneat-co/sneat-ext-contracts/media v0.1.2
-	github.com/sneat-co/sneat-go-core v0.91.13
+	github.com/sneat-co/sneat-go-core v0.91.14
 	github.com/strongo/validation v0.0.21
 	google.golang.org/api v0.318.0
 )
