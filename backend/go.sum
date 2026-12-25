@@ -26,8 +26,8 @@ github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/cloudmock v0
 github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/cloudmock v0.63.0/go.mod h1:2YwTTZvg1Nhk8hvfr9RsA80ehY7dU4bJWWem7ailECQ=
 github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping v0.63.0 h1:BvrXkC8g/MqI7lyJt0Jddjuo1hm+NlNx4theSFfhfw8=
 github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping v0.63.0/go.mod h1:O5gqO+rsDs9p6eDe5MNSLfSIcoiw1iGqkyQbiiFCWhU=
-github.com/RoaringBitmap/roaring/v2 v2.34.0 h1:skfME6MO8OUV8SHAoYeUqgEm8hYQNNBVH/Y6RkqfdUA=
-github.com/RoaringBitmap/roaring/v2 v2.34.0/go.mod h1:BZufmFbox589n3j5eOmyTaLSGXbRLc2LmQvjKjzSEGU=
+github.com/RoaringBitmap/roaring/v2 v2.36.0 h1:5C8DG2NueScfh9wg3he+vlpakFF9YfZXvN1jJMTiifc=
+github.com/RoaringBitmap/roaring/v2 v2.36.0/go.mod h1:BZufmFbox589n3j5eOmyTaLSGXbRLc2LmQvjKjzSEGU=
 github.com/bits-and-blooms/bitset v1.29.0 h1:xq4g46l2NlweICLMDJ8LiyrZJQJTeC2Q0b3CCnLCAbg=
 github.com/bits-and-blooms/bitset v1.29.0/go.mod h1:7hO7Gc7Pp1vODcmWvKMRA9BNmbv6a/7QIWpPxHddWR8=
 github.com/cespare/xxhash/v2 v2.3.0 h1:UL815xU9SqsFlibzuggzjXhog7bL6oX9BbNZnL2UFvs=
@@ -37,8 +37,8 @@ github.com/cncf/xds/go v0.0.0-20260202195803-dba9d589def2/go.mod h1:qwXFYgsP6T7X
 github.com/creack/pty v1.1.9/go.mod h1:oKZEueFk5CKHvIhNR5MUki03XCEU+Q6VDXinZuGJ33E=
 github.com/crediterra/money v0.4.4 h1:OJSL2EwFUd2MVP0okVPBiXzmNLkxeNm5c7p+bh3Bhtk=
 github.com/crediterra/money v0.4.4/go.mod h1:v1LjiUrGIVmK0L070iz4ghVDhqVGiyd9vNX0XJOLGak=
-github.com/dal-go/dalgo v0.105.5 h1:hFEeasc7vlawibZ9i3tE3bcOXMCoIAN7JaGP9qU80+I=
-github.com/dal-go/dalgo v0.105.5/go.mod h1:phnBOlB2WTlOf3wcRp6YC/h8nX4X/F39M+EquXZSJLw=
+github.com/dal-go/dalgo v0.105.6 h1:m1eB3fvyy6Sz9cslJrGBEHUbl+kFgwCFCjeIjYzS+Lc=
+github.com/dal-go/dalgo v0.105.6/go.mod h1:s3uj6ja8Le+eR5ijVKVboWF2WkusLOeASGNboZkup2k=
 github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a h1:2Nx+YDFp67QSudMeLX/W/G5tWrP1tk5+H7ANR4pdK3E=
 github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a/go.mod h1:8yuL/qjLpoIv+SGjw9MHcZFv5VRAq5+4sWCqmpC0iVM=
 github.com/envoyproxy/go-control-plane v0.14.0 h1:hbG2kr4RuFj222B6+7T83thSPqLjwBIfQawTkC++2HA=
